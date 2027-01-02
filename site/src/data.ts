@@ -84,6 +84,7 @@ export const featured: Project[] = [
     ],
     stack: ['Flutter', 'Firebase', 'BLoC', 'Cloud Functions'],
     links: [
+      { label: 'Website', href: 'https://stndrd.app' },
       { label: 'App Store', href: 'https://apps.apple.com/us/app/id1573298047' },
       { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=uni.cbum' },
     ],
@@ -106,6 +107,11 @@ export const featured: Project[] = [
     ],
     stack: ['Flutter', 'GetX', 'Go', 'MongoDB', 'Firebase'],
     links: [
+      { label: 'Website', href: 'https://groundsapp.co' },
+      {
+        label: 'App Store',
+        href: 'https://apps.apple.com/us/app/grounds-fitness-app-for-women/id6450262705',
+      },
       {
         label: 'Google Play',
         href: 'https://play.google.com/store/apps/details?id=co.groundsapp.grounds',
@@ -115,16 +121,17 @@ export const featured: Project[] = [
     screen: 'community',
   },
   {
-    id: 'reset',
-    name: 'RESET',
+    id: 'l1ft',
+    name: 'L1FT',
     kind: 'Holistic fitness app · iOS and Android',
     year: '2024 – now',
     role: 'Software Engineer, S93 Partner',
     summary:
-      "A women's holistic fitness platform by L1FT, founded by trainer Jenna de Leon.",
+      "A women's holistic fitness platform, founded by trainer Jenna de Leon.",
     points: ['Feature development and store releases for the Flutter app.'],
     stack: ['Flutter', 'Firebase'],
     links: [
+      { label: 'Website', href: 'https://il1ft.com' },
       { label: 'App Store', href: 'https://apps.apple.com/us/app/id1557355944' },
       {
         label: 'Google Play',

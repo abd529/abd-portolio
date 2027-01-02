@@ -331,7 +331,7 @@ export default function Phone3D({ view, onView, spins, tilt = TILT, className = 
         <div className="p3d-front" style={{ transform: `translateZ(${DEPTH / 2 + 0.5}px)` }}>
           <div className="p3d-screen">
             <div className="os">
-              <div className={`status ${project && !['macropath', 'grounds', 'reset'].includes(project.id) ? 'light' : project ? 'dark' : 'light'}`}>
+              <div className={`status ${project && !['macropath', 'grounds', 'l1ft'].includes(project.id) ? 'light' : project ? 'dark' : 'light'}`}>
                 <span>{clock}</span>
                 <span className="sig">
                   <i />

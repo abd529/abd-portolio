@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react'
 
 // Variable-font headline. Each letter changes width and weight with its
-// distance from the cursor; with no cursor (touch) a slow wave runs through it.
+// distance from the cursor; with no cursor nearby the letters rest still.
 
 interface Props {
   text: string
@@ -53,11 +53,10 @@ export default function Kinetic({
     })
     io.observe(el)
 
-    const frame = (now: number) => {
-      const t = now / 1000
+    const frame = () => {
       for (let i = 0; i < letters.length; i++) {
         const l = letters[i]
-        let target: number
+        let target = 0
         if (fine && mouse.active) {
           const r = l.getBoundingClientRect()
           const dx = mouse.x - (r.left + r.width / 2)
@@ -65,9 +64,6 @@ export default function Kinetic({
           const d = Math.hypot(dx, dy)
           const k = Math.max(0, 1 - d / radius)
           target = k * k * (3 - 2 * k)
-        } else {
-          target = 0.5 + 0.5 * Math.sin(t * 1.3 - i * 0.55)
-          target *= 0.85
         }
         cur[i] += (target - cur[i]) * 0.14
         const a = wdth[0] + (wdth[1] - wdth[0]) * cur[i]

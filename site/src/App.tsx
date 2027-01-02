@@ -101,8 +101,8 @@ function Nav() {
       </p>
       <div className="nav-links">
         <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
         <a href="#builds">Builds</a>
-        <a href="#changelog">Changelog</a>
         <a className="nav-cta" href={`mailto:${profile.email}`}>
           Email me
         </a>
@@ -451,9 +451,14 @@ export default function App() {
           ) : null}
         </section>
 
+        <section className="sec" id="experience">
+          <BigHead n="02" ghost="Work" solid="experience" note="Where I've worked, newest role first." />
+          <Changelog />
+        </section>
+
         <section className="sec" id="builds">
           <BigHead
-            n="02"
+            n="03"
             ghost="Builds &"
             solid="experiments"
             note="Things I made on my own time, or led myself."
@@ -463,11 +468,6 @@ export default function App() {
               <BuildRow key={p.id} p={p} i={i} onOpen={wide ? openOnPhone : undefined} />
             ))}
           </div>
-        </section>
-
-        <section className="sec" id="changelog">
-          <BigHead n="03" ghost="Change" solid="log" note="My experience, newest release first." />
-          <Changelog />
         </section>
 
         <section className="sec sec-wide" id="toolkit">
