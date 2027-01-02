@@ -1962,3 +1962,19 @@ dd {
     font-size: 40px;
   }
 }
+
+/* ---------- two-column stage: size headings from the text column, not the window ---------- */
+@media (min-width: 980px) {
+  .stage-copy {
+    container-type: inline-size;
+  }
+  .hero h1 {
+    font-size: min(clamp(64px, 9.4vw, 158px), 17cqw);
+  }
+  .work-head .big-head h2 {
+    font-size: min(clamp(42px, 11vw, 190px), 20cqw);
+  }
+  .chapter h3 {
+    font-size: min(clamp(64px, 9.6vw, 164px), 15cqw);
+  }
+}

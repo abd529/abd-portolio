@@ -16,7 +16,9 @@ import Phone3D from './Phone3D'
 import Shader from './Shader'
 import { Panel, Phone } from './screens'
 
-const TITLE_WDTH: [number, number] = [70, 118]
+const TITLE_WDTH: [number, number] = [70, 104]
+// Capped so the widened letters stay inside the text column, clear of the phone.
+const NAME_WDTH: [number, number] = [68, 108]
 const ROW_WDTH: [number, number] = [66, 112]
 const TITLE_WGHT: [number, number] = [820, 900]
 
@@ -100,7 +102,7 @@ function Nav() {
         <i /> Lahore <LahoreTime />
       </p>
       <div className="nav-links">
-        <a href="#work">Work</a>
+        <a href="#work">Products</a>
         <a href="#experience">Experience</a>
         <a href="#builds">Builds</a>
         <a className="nav-cta" href={`mailto:${profile.email}`}>
@@ -394,8 +396,8 @@ export default function App() {
                 <i /> {profile.title} · {profile.location}
               </p>
               <h1>
-                <Kinetic text="ABDULLAH" />
-                <Kinetic text="AYAZ" className="accent-dot" />
+                <Kinetic text="ABDULLAH" wdth={NAME_WDTH} />
+                <Kinetic text="AYAZ" className="accent-dot" wdth={NAME_WDTH} />
               </h1>
               <p className="lede">
                 I build <em>mobile products</em> and ship them end to end: the Flutter app, the Go
@@ -428,9 +430,9 @@ export default function App() {
             <div id="work" className="work-head">
               <BigHead
                 n="01"
-                ghost="Selected"
-                solid="work"
-                note="Products with real users, on the App Store and Google Play."
+                ghost="Shipped"
+                solid="products"
+                note="Apps with real users, on the App Store and Google Play."
               />
             </div>
             {featured.map((p, i) => (
